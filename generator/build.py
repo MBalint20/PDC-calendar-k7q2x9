@@ -1,19 +1,16 @@
 import datetime as dt, hashlib
 D=dt.date
-SPORTTV_UNC=("Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). "
- "BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított a PDC-vel a nagy tornákra, "
- "így várhatóan Sport1/Sport2 – ez nem megerősített.")
-MAX4_UNC=("Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). "
- "BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 és a NET4+ adta élőben.")
+SPORTTV_UNC="Várhatóan Sport TV (Sport1/Sport2) – nem megerősített"
+MAX4_UNC="Várhatóan MAX4 / NET4+ – nem megerősített"
 NONE_UNC="Magyar közvetítő még nem ismert. A Players Championship versenyek jellemzően csak a PDCTV streamen láthatók."
-EO_UNC="Magyar közvetítő még nem ismert (új torna, nincs hivatalos információ)."
+EO_UNC="Magyar közvetítő még nem ismert"
 PDC="https://www.pdc.tv"; PDCE="https://www.pdc-europe.tv"
 ev=[]
 def add(name,s,e,loc,tv,url,desc,cat,tent=False):
     ev.append(dict(name=name,s=s,e=e,loc=loc,tv=tv,url=url,desc=desc,cat=cat,tent=tent))
 
 add("PDC World Darts Championship 2026/27",D(2026,12,11),D(2027,1,3),"Alexandra Palace (Great Hall), London, Egyesült Királyság",
-    "Sport TV – Sport1 (megerősítve, a döntő jan. 3-án 21:00-tól a Sport1-en)",PDC,
+    "Sport TV (Sport1/Sport2)",PDC,
     "A PDC világbajnokság, 128 játékos. Játékszünet: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve.","Major")
 add("Winmau World Masters 2027",D(2027,1,27),D(2027,1,31),"Marshall Arena, Milton Keynes, Egyesült Királyság",SPORTTV_UNC,PDC,
     "Az év első major tornája (a korábbi The Masters helyett). Dátum a PDC 2027-es naptára szerint.","Major")
@@ -107,7 +104,7 @@ ev=[e for e in ev if e["cat"] not in EXCLUDE_CATS and e["name"] not in NO_HU_TV]
 # ---------------------------------------------------------------------------
 SESSIONS={}
 def _wc():
-    WC_TV="Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában)"
+    WC_TV="Sport TV (Sport1 vagy Sport2)"
     out=[]
     days=[(D(2026,12,11),None,"20:00","1. kör"),(D(2026,12,12),"13:30","20:00","1. kör"),(D(2026,12,13),"13:30","20:00","1. kör"),
           (D(2026,12,14),None,"20:00","1. kör"),(D(2026,12,15),"13:30","20:00","1. kör"),(D(2026,12,16),"13:30","20:00","1. kör"),
@@ -120,7 +117,7 @@ def _wc():
         if aft: out.append((d,aft,"17:30",f"délutáni ülés ({rnd})",WC_TV))
         out.append((d,eve,"00:00",f"esti ülés ({rnd})",WC_TV))
     out.append((D(2027,1,2),"20:30","00:00","elődöntők",WC_TV))
-    out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport TV – Sport1 (megerősítve)"))
+    out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport1"))
     return out
 SESSIONS["PDC World Darts Championship 2026/27"]=_wc()
 
@@ -152,10 +149,7 @@ for e in sorted(ev,key=lambda x:(x["s"],x["name"])):
             e_dt=dt.datetime(d.year,d.month,d.day,eh,em)
             if e_dt<=s_dt: e_dt+=dt.timedelta(days=1)
             suid=hashlib.sha1(f"{e['name']}|{d}|{st}".encode()).hexdigest()[:20]+"@pdc-darts-2027.hu"
-            sdesc=(f"{e['name']} – {label}\nKezdés (magyar idő): {d:%Y.%m.%d.} {st}\n"
-                   f"Várható befejezés: kb. {e_dt:%H:%M} (becslés, a meccsek hosszától függ)\n"
-                   f"Helyszín: {e['loc']}\n\nMagyar közvetítő: {tv or e['tv']}\n\n{e['desc']}\n\n"
-                   f"A kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal: {e['url']}")
+            sdesc=f"Közvetítés: {tv or e['tv']}"
             L+=["BEGIN:VEVENT",f"UID:{suid}",f"DTSTAMP:{stamp}",
                 f"DTSTART;TZID=Europe/Budapest:{s_dt:%Y%m%dT%H%M%S}",f"DTEND;TZID=Europe/Budapest:{e_dt:%Y%m%dT%H%M%S}",
                 f"SUMMARY:{esc('🎯 '+e['name']+' – '+label)}",f"LOCATION:{esc(e['loc'])}",
@@ -166,9 +160,7 @@ for e in sorted(ev,key=lambda x:(x["s"],x["name"])):
     dur=f"{e['s']:%Y.%m.%d.}" + ("" if e["s"]==e["e"] else f" – {e['e']:%Y.%m.%d.}")
     status=("Dátum státusza: BIZONYTALAN / nem hivatalosan megerősített." if e["tent"]
             else "Dátum státusza: a PDC hivatalos naptára / szervezői bejelentés szerint.")
-    desc=(f"{e['name']}\nIdőtartam: {dur}\nHelyszín: {e['loc']}\n\n"
-          f"Magyar közvetítő: {e['tv']}\n\n{e['desc']}\n\n{status}\nHivatalos oldal: {e['url']}\n"
-          "A pontos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.")
+    desc=f"Közvetítés: {e['tv']}"
     L+=["BEGIN:VEVENT",f"UID:{uid}",f"DTSTAMP:{stamp}",
         f"DTSTART;VALUE=DATE:{e['s']:%Y%m%d}",f"DTEND;VALUE=DATE:{(e['e']+dt.timedelta(days=1)):%Y%m%d}",
         f"SUMMARY:{esc(('[?] ' if e['tent'] else '')+'🎯 '+e['name'])}",f"LOCATION:{esc(e['loc'])}",
