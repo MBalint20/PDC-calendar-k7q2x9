@@ -14,7 +14,7 @@ def add(name,s,e,loc,tv,url,desc,cat,tent=False):
 
 add("PDC World Darts Championship 2026/27",D(2026,12,11),D(2027,1,3),"Alexandra Palace (Great Hall), London, Egyesült Királyság",
     "Sport TV – Sport1 (megerősítve, a döntő jan. 3-án 21:00-tól a Sport1-en)",PDC,
-    "A PDC világbajnokság, 128 játékos. Karácsonyi szünet: dec. 24–27. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve.","Major")
+    "A PDC világbajnokság, 128 játékos. Játékszünet: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve.","Major")
 add("Winmau World Masters 2027",D(2027,1,27),D(2027,1,31),"Marshall Arena, Milton Keynes, Egyesült Királyság",SPORTTV_UNC,PDC,
     "Az év első major tornája (a korábbi The Masters helyett). Dátum a PDC 2027-es naptára szerint.","Major")
 add("Bahrain Darts Masters 2027 (World Series of Darts)",D(2027,1,14),D(2027,1,15),"Exhibition World Bahrain, Sakhir, Bahrein",SPORTTV_UNC,PDC,
@@ -84,7 +84,35 @@ add("Grand Slam of Darts 2027",D(2027,11,6),D(2027,11,14),"Wolverhampton, Egyes�
 add("Players Championship Finals 2027",D(2027,11,26),D(2027,11,28),"Butlin's Minehead Resort, Minehead, Egyesült Királyság",SPORTTV_UNC,PDC,
     "A ProTour-szezon legjobb 64 játékosának döntője.","Major")
 
-def esc(t): return t.replace("\\","\\\\").replace(";","\;").replace(",","\\,").replace("\n","\\n")
+# ---------------------------------------------------------------------------
+# JÁTÉKREND (ülések) – MAGYAR IDŐ SZERINT (Europe/Budapest)
+# Ha egy tornához itt ülések szerepelnek, a naptárban az egész napos esemény
+# helyett külön időpontos események jelennek meg (délutáni / esti ülés stb.).
+# Formátum: (dátum, "kezdés", "várható vége", "megnevezés", tv vagy None)
+# A tv None esetén a torna általános közvetítői szövege érvényes.
+# Csak a PDC hivatalos játékrendjéből vegyél fel időpontot (UK idő + 1 óra télen,
+# nyári időszámításban is +1 óra, mert az Egyesült Királyság is vált).
+# ---------------------------------------------------------------------------
+SESSIONS={}
+def _wc():
+    WC_TV="Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában)"
+    out=[]
+    days=[(D(2026,12,11),None,"20:00","1. kör"),(D(2026,12,12),"13:30","20:00","1. kör"),(D(2026,12,13),"13:30","20:00","1. kör"),
+          (D(2026,12,14),None,"20:00","1. kör"),(D(2026,12,15),"13:30","20:00","1. kör"),(D(2026,12,16),"13:30","20:00","1. kör"),
+          (D(2026,12,17),"13:30","20:00","1. kör"),(D(2026,12,18),"13:30","20:00","1. kör"),(D(2026,12,19),"13:30","20:00","1. kör"),
+          (D(2026,12,20),"13:30","20:00","2. kör"),(D(2026,12,21),"13:30","20:00","2. kör"),(D(2026,12,22),"13:30","20:00","2. kör"),
+          (D(2026,12,23),"13:30","20:00","2. kör"),(D(2026,12,27),"13:30","20:00","3. kör"),(D(2026,12,28),"13:30","20:00","3. kör"),
+          (D(2026,12,29),"13:30","20:00","3. kör / nyolcaddöntő"),(D(2026,12,30),"13:30","20:00","3. kör / nyolcaddöntő"),
+          (D(2027,1,1),"13:30","20:00","negyeddöntők")]
+    for d,aft,eve,rnd in days:
+        if aft: out.append((d,aft,"17:30",f"délutáni ülés ({rnd})",WC_TV))
+        out.append((d,eve,"00:00",f"esti ülés ({rnd})",WC_TV))
+    out.append((D(2027,1,2),"20:30","00:00","elődöntők",WC_TV))
+    out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport TV – Sport1 (megerősítve)"))
+    return out
+SESSIONS["PDC World Darts Championship 2026/27"]=_wc()
+
+def esc(t): return t.replace("\\","\\\\").replace(";","\\;").replace(",","\\,").replace("\n","\\n")
 def fold(line):
     b=line.encode("utf-8"); out=[]; cur=b""; lim=75
     for ch in line:
@@ -104,6 +132,24 @@ L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//PDC Darts 2027 HU//Claude//HU","CA
 seen=set()
 for e in sorted(ev,key=lambda x:(x["s"],x["name"])):
     key=(e["name"],e["s"]); assert key not in seen; seen.add(key)
+    if e["name"] in SESSIONS:
+        # Meghirdetett játéknapok: egész napos esemény helyett időpontos ülések (magyar idő)
+        for (d,st,en,label,tv) in SESSIONS[e["name"]]:
+            sh,sm=map(int,st.split(":")); eh,em=map(int,en.split(":"))
+            s_dt=dt.datetime(d.year,d.month,d.day,sh,sm)
+            e_dt=dt.datetime(d.year,d.month,d.day,eh,em)
+            if e_dt<=s_dt: e_dt+=dt.timedelta(days=1)
+            suid=hashlib.sha1(f"{e['name']}|{d}|{st}".encode()).hexdigest()[:20]+"@pdc-darts-2027.hu"
+            sdesc=(f"{e['name']} – {label}\nKezdés (magyar idő): {d:%Y.%m.%d.} {st}\n"
+                   f"Várható befejezés: kb. {e_dt:%H:%M} (becslés, a meccsek hosszától függ)\n"
+                   f"Helyszín: {e['loc']}\n\nMagyar közvetítő: {tv or e['tv']}\n\n{e['desc']}\n\n"
+                   f"A kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal: {e['url']}")
+            L+=["BEGIN:VEVENT",f"UID:{suid}",f"DTSTAMP:{stamp}",
+                f"DTSTART;TZID=Europe/Budapest:{s_dt:%Y%m%dT%H%M%S}",f"DTEND;TZID=Europe/Budapest:{e_dt:%Y%m%dT%H%M%S}",
+                f"SUMMARY:{esc('🎯 '+e['name']+' – '+label)}",f"LOCATION:{esc(e['loc'])}",
+                f"DESCRIPTION:{esc(sdesc)}",f"URL:{e['url']}",f"CATEGORIES:{esc('Darts,'+e['cat']).replace(chr(92)+',',',',1)}",
+                "STATUS:CONFIRMED","TRANSP:OPAQUE","END:VEVENT"]
+        continue
     uid=hashlib.sha1(f"{e['name']}|{e['s']}".encode()).hexdigest()[:20]+"@pdc-darts-2027.hu"
     dur=f"{e['s']:%Y.%m.%d.}" + ("" if e["s"]==e["e"] else f" – {e['e']:%Y.%m.%d.}")
     status=("Dátum státusza: BIZONYTALAN / nem hivatalosan megerősített." if e["tent"]
