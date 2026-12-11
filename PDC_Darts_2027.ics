@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0005e9a9c81a992f2ba0@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261211T200000
 DTEND;TZID=Europe/Budapest:20261212T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -47,7 +47,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:da44b2a8e86111ef4849@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261212T133000
 DTEND;TZID=Europe/Budapest:20261212T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -69,7 +69,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:88f5bc7899de8a07b8e6@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261212T200000
 DTEND;TZID=Europe/Budapest:20261213T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -90,7 +90,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57189b607540c2639f6e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261213T133000
 DTEND;TZID=Europe/Budapest:20261213T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -112,7 +112,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57f5048db31d6a67b53e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261213T200000
 DTEND;TZID=Europe/Budapest:20261214T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -133,7 +133,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f20af491c0f2209cf62d@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261214T200000
 DTEND;TZID=Europe/Budapest:20261215T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -154,7 +154,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1a928a57c69df1b0c532@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261215T133000
 DTEND;TZID=Europe/Budapest:20261215T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -176,7 +176,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95f9fd1f4a8e6317c5db@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261215T200000
 DTEND;TZID=Europe/Budapest:20261216T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -197,7 +197,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6bb63f783bc7090803@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261216T133000
 DTEND;TZID=Europe/Budapest:20261216T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -219,7 +219,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:71247c1e8acc4a65b8ee@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261216T200000
 DTEND;TZID=Europe/Budapest:20261217T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -240,7 +240,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac99951fb02b3975cad@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261217T133000
 DTEND;TZID=Europe/Budapest:20261217T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -262,7 +262,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5b17eb2bb38126d88eef@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261217T200000
 DTEND;TZID=Europe/Budapest:20261218T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -283,7 +283,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:203ca2f96c37dadd1821@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261218T133000
 DTEND;TZID=Europe/Budapest:20261218T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -305,7 +305,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d6659a68d66afa9496c5@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261218T200000
 DTEND;TZID=Europe/Budapest:20261219T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -326,7 +326,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9fa0d966f445b1ca7266@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261219T133000
 DTEND;TZID=Europe/Budapest:20261219T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
@@ -348,7 +348,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:143c47b479027e0b4ba2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261219T200000
 DTEND;TZID=Europe/Budapest:20261220T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
@@ -369,7 +369,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c29c2b8d0f5cad29a06b@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261220T133000
 DTEND;TZID=Europe/Budapest:20261220T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
@@ -391,7 +391,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bd31a6e8f834be928f09@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261220T200000
 DTEND;TZID=Europe/Budapest:20261221T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
@@ -412,7 +412,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5bde3aa505488b5b5fa9@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261221T133000
 DTEND;TZID=Europe/Budapest:20261221T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
@@ -434,7 +434,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:740ae72b18d0a872279d@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261221T200000
 DTEND;TZID=Europe/Budapest:20261222T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
@@ -455,7 +455,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e4bd80c803087b817d06@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261222T133000
 DTEND;TZID=Europe/Budapest:20261222T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
@@ -477,7 +477,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95c4731b3af49c74971a@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261222T200000
 DTEND;TZID=Europe/Budapest:20261223T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
@@ -498,7 +498,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2a9ac96053b879b4a3c8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261223T133000
 DTEND;TZID=Europe/Budapest:20261223T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
@@ -520,7 +520,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:12673545f7e5221b6364@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261223T200000
 DTEND;TZID=Europe/Budapest:20261224T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
@@ -541,7 +541,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c5cd1de6f8de83f04a@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261227T133000
 DTEND;TZID=Europe/Budapest:20261227T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
@@ -563,7 +563,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d7c7c1aec93e80d1338@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261227T200000
 DTEND;TZID=Europe/Budapest:20261228T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör)
@@ -584,7 +584,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d98ea0d8c6f92694361b@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261228T133000
 DTEND;TZID=Europe/Budapest:20261228T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
@@ -606,7 +606,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bc955f882ba2fcd9203b@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261228T200000
 DTEND;TZID=Europe/Budapest:20261229T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör)
@@ -627,7 +627,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d3e0d614c7bc27c50cdb@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261229T133000
 DTEND;TZID=Europe/Budapest:20261229T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
@@ -649,7 +649,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a98d982c90764e6f11@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261229T200000
 DTEND;TZID=Europe/Budapest:20261230T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör 
@@ -671,7 +671,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4362543a420b9365fcc6@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261230T133000
 DTEND;TZID=Europe/Budapest:20261230T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
@@ -693,7 +693,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5e2a5d24cc6cd26e0730@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20261230T200000
 DTEND;TZID=Europe/Budapest:20261231T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör 
@@ -715,7 +715,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1b875b1518a506dec744@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20270101T133000
 DTEND;TZID=Europe/Budapest:20270101T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (ne
@@ -737,7 +737,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fc7f08a395078c4b96@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20270101T200000
 DTEND;TZID=Europe/Budapest:20270102T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (negyedd
@@ -759,7 +759,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dfe89a1da7e17948bf04@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20270102T203000
 DTEND;TZID=Europe/Budapest:20270103T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – elődöntők
@@ -780,7 +780,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a8d8f0caa9c57ef831c4@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;TZID=Europe/Budapest:20270103T210000
 DTEND;TZID=Europe/Budapest:20270104T003000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – DÖNTŐ
@@ -800,7 +800,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d16b183bdf64852182bf@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎯 Bahrain Darts Masters 2027 (World Series of Darts)
@@ -822,7 +822,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bab1a858bcf0b9921d8a@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
 SUMMARY:[?] 🎯 Dubai Darts Masters 2027 (World Series of Darts)
@@ -845,7 +845,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c7d1ae44adb18b35d6@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎯 Winmau World Masters 2027
@@ -867,7 +867,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f604471d6a7c377985f@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎯 Premier League Darts 2027 – 1. forduló (Glasgow)
@@ -889,48 +889,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aa61324eac7b6fc94cbd@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:🎯 Players Championship 1 – 2027
-LOCATION:Milton Keynes\, Egyesült Királyság
-DESCRIPTION:Players Championship 1 – 2027\nIdőtartam: 2027.02.08.\nHelys
- zín: Milton Keynes\, Egyesült Királyság\n\nMagyar közvetítő: Magyar
-  közvetítő még nem ismert. A Players Championship versenyek jellemzőe
- n csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny
-  Tour Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a 
- PDC hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal:
-  https://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna 
- előtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f84218602c0802ddda24@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:🎯 Players Championship 2 – 2027
-LOCATION:Milton Keynes\, Egyesült Királyság
-DESCRIPTION:Players Championship 2 – 2027\nIdőtartam: 2027.02.09.\nHelys
- zín: Milton Keynes\, Egyesült Királyság\n\nMagyar közvetítő: Magyar
-  közvetítő még nem ismert. A Players Championship versenyek jellemzőe
- n csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny
-  Tour Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a 
- PDC hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal:
-  https://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna 
- előtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2cd07170739ee12193f2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🎯 Premier League Darts 2027 – 2. forduló (Berlin)
@@ -953,7 +913,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e86abfcb448ea2f579f@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:🎯 European Tour 1/15 – Baltic Sea Darts Open 2027
@@ -973,48 +933,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4e4559adc39cdb08bbd4@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-SUMMARY:🎯 Players Championship 3 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 3 – 2027\nIdőtartam: 2027.02.16.\nHelys
- zín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közvet
- ítő még nem ismert. A Players Championship versenyek jellemzően csak a
-  PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Ca
- rd-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiva
- talos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:/
- /www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:78e2b8e1b7d8106363fe@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:🎯 Players Championship 4 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 4 – 2027\nIdőtartam: 2027.02.17.\nHelys
- zín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közvet
- ítő még nem ismert. A Players Championship versenyek jellemzően csak a
-  PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Ca
- rd-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiva
- talos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:/
- /www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b8f64f28f1db43256a64@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:🎯 Premier League Darts 2027 – 3. forduló (Newcastle)
@@ -1037,7 +957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:020c45572972a5bfe7c4@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎯 European Tour 2/15 – Poland Darts Open 2027
@@ -1057,48 +977,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:91aabb51c9f20a199484@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:🎯 Players Championship 5 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 5 – 2027\nIdőtartam: 2027.02.23.\nHelys
- zín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közvet
- ítő még nem ismert. A Players Championship versenyek jellemzően csak a
-  PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Ca
- rd-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiva
- talos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:/
- /www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:66d8413146981134ed52@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-SUMMARY:🎯 Players Championship 6 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 6 – 2027\nIdőtartam: 2027.02.24.\nHelys
- zín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közvet
- ítő még nem ismert. A Players Championship versenyek jellemzően csak a
-  PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Ca
- rd-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiva
- talos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:/
- /www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:73362727872557d53a54@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:🎯 Premier League Darts 2027 – 4. forduló (Belfast)
@@ -1121,7 +1001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d0880fae73bb86e4070@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎯 European Tour 3/15 – International Darts Open 2027
@@ -1142,7 +1022,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:485e273d20e586f9cd5f@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎯 Premier League Darts 2027 – 5. forduló (Cardiff)
@@ -1165,7 +1045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0a30f23915e38b9ba3@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:🎯 UK Open 2027
@@ -1186,7 +1066,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e3b7ff3402d08d60a01@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:🎯 Premier League Darts 2027 – 6. forduló (Nottingham)
@@ -1208,48 +1088,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:193faf71413e604d85de@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:🎯 Players Championship 7 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 7 – 2027\nIdőtartam: 2027.03.15.\nHelys
- zín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar kö
- zvetítő még nem ismert. A Players Championship versenyek jellemzően cs
- ak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tou
- r Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC 
- hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: htt
- ps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna elő
- tt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4a509f554b59a4aeeddb@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-SUMMARY:🎯 Players Championship 8 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 8 – 2027\nIdőtartam: 2027.03.16.\nHelys
- zín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar kö
- zvetítő még nem ismert. A Players Championship versenyek jellemzően cs
- ak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tou
- r Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC 
- hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: htt
- ps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna elő
- tt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:4498e1859cde73cdd581@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎯 Premier League Darts 2027 – 7. forduló (Dublin)
@@ -1272,7 +1112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e87c5261cf68eff1ae48@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:🎯 European Tour 4/15 – Darts Grand Prix de France 2027
@@ -1293,7 +1133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:940352c39139bffe30c8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:🎯 Premier League Darts 2027 – 8. forduló (Antwerpen)
@@ -1316,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88f77178ee0c40c24b4c@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270330
 SUMMARY:🎯 European Tour 5/15 – German Darts Grand Prix 2027
@@ -1337,7 +1177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cf7338cd28ba8f3a1795@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:🎯 Premier League Darts 2027 – 9. forduló (Brighton)
@@ -1360,7 +1200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f6ae4b4c099c0c2d8657@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎯 European Tour 6/15 – European Darts Grand Prix 2027
@@ -1381,7 +1221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d2f6fd3bda2505d39d8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎯 Premier League Darts 2027 – 10. forduló (Manchester)
@@ -1403,48 +1243,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:84c4fbf7b7aa002b8a7b@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270413
-SUMMARY:🎯 Players Championship 9 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 9 – 2027\nIdőtartam: 2027.04.12.\nHelys
- zín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közvet
- ítő még nem ismert. A Players Championship versenyek jellemzően csak a
-  PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Ca
- rd-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiva
- talos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:/
- /www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f9622127984996bc7eba@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
-SUMMARY:🎯 Players Championship 10 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 10 – 2027\nIdőtartam: 2027.04.13.\nHely
- szín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közve
- títő még nem ismert. A Players Championship versenyek jellemzően csak 
- a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour C
- ard-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiv
- atalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:
- //www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0a3b0952331460ca5403@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:🎯 Premier League Darts 2027 – 11. forduló (Rotterdam)
@@ -1467,7 +1267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:67ecde878d00d57bd2ed@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:🎯 European Tour 7/15 – European Darts Trophy 2027
@@ -1487,48 +1287,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:623af83a19ea03f89b88@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
-SUMMARY:🎯 Players Championship 11 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 11 – 2027\nIdőtartam: 2027.04.20.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4cb18157ea95cbb38bee@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:🎯 Players Championship 12 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 12 – 2027\nIdőtartam: 2027.04.21.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:341a7c3e8e0b37c15b49@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:🎯 Premier League Darts 2027 – 12. forduló (Liverpool)
@@ -1551,7 +1311,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:546caec507901aef1310@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:🎯 Premier League Darts 2027 – 13. forduló (Birmingham)
@@ -1573,48 +1333,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:82fad8b5e22eda1e217b@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:🎯 Players Championship 13 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 13 – 2027\nIdőtartam: 2027.05.03.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:622a735890c7ae6ad04c@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
-SUMMARY:🎯 Players Championship 14 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 14 – 2027\nIdőtartam: 2027.05.04.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1681f8766116de7929b8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:🎯 Premier League Darts 2027 – 14. forduló (Leeds)
@@ -1637,7 +1357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788c31d7c5b12a6386c9@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
 SUMMARY:🎯 European Tour 8/15 – Austrian Darts Open 2027
@@ -1658,7 +1378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9dd8f183a838ceb8ab4e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:🎯 Premier League Darts 2027 – 15. forduló (Aberdeen)
@@ -1680,48 +1400,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a51a40361198f0b84469@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
-SUMMARY:🎯 Players Championship 15 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 15 – 2027\nIdőtartam: 2027.05.17.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:038db50053a2aaa5eec2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270518
-DTEND;VALUE=DATE:20270519
-SUMMARY:🎯 Players Championship 16 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 16 – 2027\nIdőtartam: 2027.05.18.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:de2775f6063c591b4457@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎯 Premier League Darts 2027 – 16. forduló (Sheffield)
@@ -1744,7 +1424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43810d2e03dfac3b8f9f@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:🎯 European Tour 9/15 – Czech Darts Open 2027
@@ -1764,7 +1444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abf17cfa05ccbd56ec81@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:🎯 Premier League Darts 2027 – Döntő (Finals Night)
@@ -1785,48 +1465,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f44e14661eb672a04d43@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:🎯 Players Championship 17 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 17 – 2027\nIdőtartam: 2027.05.31.\nHely
- szín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közve
- títő még nem ismert. A Players Championship versenyek jellemzően csak 
- a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour C
- ard-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiv
- atalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:
- //www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b6c786fcf69d108677c2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:🎯 Players Championship 18 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 18 – 2027\nIdőtartam: 2027.06.01.\nHely
- szín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közve
- títő még nem ismert. A Players Championship versenyek jellemzően csak 
- a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour C
- ard-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiv
- atalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:
- //www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:978379505b0d1a26b5ba@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:🎯 PDC World Cup of Darts 2027
@@ -1847,48 +1487,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7cf99626ad86b99b9ed0@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
-SUMMARY:🎯 Players Championship 19 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 19 – 2027\nIdőtartam: 2027.06.15.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:917dd5d101eebc7cf9f2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-SUMMARY:🎯 Players Championship 20 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 20 – 2027\nIdőtartam: 2027.06.16.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9b775ffb251736911a30@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:🎯 European Open 2027
@@ -1907,48 +1507,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2169b55cd907fe937836@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270705
-DTEND;VALUE=DATE:20270706
-SUMMARY:🎯 Players Championship 21 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 21 – 2027\nIdőtartam: 2027.07.05.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:748ead41662bde04f7a3@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270707
-SUMMARY:🎯 Players Championship 22 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 22 – 2027\nIdőtartam: 2027.07.06.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0d15e03974ec65ae0938@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:🎯 European Tour 10/15 – German Darts Open 2027
@@ -1969,7 +1529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85ed71917c1a6e04a6f8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270726
 SUMMARY:🎯 World Matchplay 2027
@@ -1990,88 +1550,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3dbc6c84181d34d24030@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270727
-DTEND;VALUE=DATE:20270728
-SUMMARY:🎯 Players Championship 23 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 23 – 2027\nIdőtartam: 2027.07.27.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e0f90f846ee7c09aae10@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
-SUMMARY:🎯 Players Championship 24 – 2027
-LOCATION:Hildesheim\, Németország
-DESCRIPTION:Players Championship 24 – 2027\nIdőtartam: 2027.07.28.\nHely
- szín: Hildesheim\, Németország\n\nMagyar közvetítő: Magyar közvetí
- tő még nem ismert. A Players Championship versenyek jellemzően csak a P
- DCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card
- -tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivata
- los naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://w
- ww.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt ér
- demes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:768b0840dff7f2a72812@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270824
-DTEND;VALUE=DATE:20270825
-SUMMARY:🎯 Players Championship 25 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 25 – 2027\nIdőtartam: 2027.08.24.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:723054e4d1e2532398cf@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270825
-DTEND;VALUE=DATE:20270826
-SUMMARY:🎯 Players Championship 26 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 26 – 2027\nIdőtartam: 2027.08.25.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:7211acaa6621fd2cf7d8@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270830
 SUMMARY:🎯 European Tour 11/15 – Slovak Darts Open 2027
@@ -2092,7 +1572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02a75da5cd7bd2a4ab8e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:🎯 European Tour 12/15 – Belgian Darts Open 2027
@@ -2112,48 +1592,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9caba23bb028fe7ad6c2@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270907
-DTEND;VALUE=DATE:20270908
-SUMMARY:🎯 Players Championship 27 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 27 – 2027\nIdőtartam: 2027.09.07.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:73ff87d1e169f480953e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
-SUMMARY:🎯 Players Championship 28 – 2027
-LOCATION:Leicester\, Egyesült Királyság
-DESCRIPTION:Players Championship 28 – 2027\nIdőtartam: 2027.09.08.\nHely
- szín: Leicester\, Egyesült Királyság\n\nMagyar közvetítő: Magyar k
- özvetítő még nem ismert. A Players Championship versenyek jellemzően 
- csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny T
- our Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PD
- C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
- ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
- őtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f7818364e7752b961efc@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
 SUMMARY:🎯 European Tour 13/15 – Swiss Darts Trophy 2027
@@ -2173,7 +1613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:77a1c71e021081bb1167@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270920
 SUMMARY:[?] 🎯 World Series of Darts Finals 2027
@@ -2194,48 +1634,8 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7c09b66485d127498325@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270921
-DTEND;VALUE=DATE:20270922
-SUMMARY:🎯 Players Championship 29 – 2027
-LOCATION:'s-Hertogenbosch (Den Bosch)\, Hollandia
-DESCRIPTION:Players Championship 29 – 2027\nIdőtartam: 2027.09.21.\nHely
- szín: 's-Hertogenbosch (Den Bosch)\, Hollandia\n\nMagyar közvetítő: Ma
- gyar közvetítő még nem ismert. A Players Championship versenyek jellem
- zően csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorver
- seny Tour Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza
- : a PDC hivatalos naptára / szervezői bejelentés szerint.\nHivatalos ol
- dal: https://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a to
- rna előtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:af105e8e158f90dddf22@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
-SUMMARY:🎯 Players Championship 30 – 2027
-LOCATION:'s-Hertogenbosch (Den Bosch)\, Hollandia
-DESCRIPTION:Players Championship 30 – 2027\nIdőtartam: 2027.09.22.\nHely
- szín: 's-Hertogenbosch (Den Bosch)\, Hollandia\n\nMagyar közvetítő: Ma
- gyar közvetítő még nem ismert. A Players Championship versenyek jellem
- zően csak a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorver
- seny Tour Card-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza
- : a PDC hivatalos naptára / szervezői bejelentés szerint.\nHivatalos ol
- dal: https://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a to
- rna előtt érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:22c0079931ad265f7361@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271004
 SUMMARY:🎯 World Grand Prix 2027
@@ -2255,48 +1655,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9fa9643c8fd4a2ddcd0e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20271005
-DTEND;VALUE=DATE:20271006
-SUMMARY:🎯 Players Championship 31 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 31 – 2027\nIdőtartam: 2027.10.05.\nHely
- szín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közve
- títő még nem ismert. A Players Championship versenyek jellemzően csak 
- a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour C
- ard-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiv
- atalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:
- //www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3bc67eb491de02b102b0@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20271006
-DTEND;VALUE=DATE:20271007
-SUMMARY:🎯 Players Championship 32 – 2027
-LOCATION:Wigan\, Egyesült Királyság
-DESCRIPTION:Players Championship 32 – 2027\nIdőtartam: 2027.10.06.\nHely
- szín: Wigan\, Egyesült Királyság\n\nMagyar közvetítő: Magyar közve
- títő még nem ismert. A Players Championship versenyek jellemzően csak 
- a PDCTV streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour C
- ard-tulajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hiv
- atalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https:
- //www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt 
- érdemes ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:531b3a08ba3c639e467e@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:🎯 European Tour 14/15 – Hungarian Darts Trophy 2027
@@ -2318,7 +1678,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d416a64ce8ccabd83d1@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271018
 SUMMARY:🎯 European Tour 15/15 – Dutch Darts Championship 2027
@@ -2338,48 +1698,8 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fe9edea89e9bd3e65985@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20271019
-DTEND;VALUE=DATE:20271020
-SUMMARY:🎯 Players Championship 33 – 2027
-LOCATION:Maastricht\, Hollandia
-DESCRIPTION:Players Championship 33 – 2027\nIdőtartam: 2027.10.19.\nHely
- szín: Maastricht\, Hollandia\n\nMagyar közvetítő: Magyar közvetítő 
- még nem ismert. A Players Championship versenyek jellemzően csak a PDCTV
-  streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card-tul
- ajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivatalos 
- naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.p
- dc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdeme
- s ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b09c922e980c7a885aca@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
-DTSTART;VALUE=DATE:20271020
-DTEND;VALUE=DATE:20271021
-SUMMARY:🎯 Players Championship 34 – 2027
-LOCATION:Maastricht\, Hollandia
-DESCRIPTION:Players Championship 34 – 2027\nIdőtartam: 2027.10.20.\nHely
- szín: Maastricht\, Hollandia\n\nMagyar közvetítő: Magyar közvetítő 
- még nem ismert. A Players Championship versenyek jellemzően csak a PDCTV
-  streamen láthatók.\n\nPDC ProTour egynapos rangsorverseny Tour Card-tul
- ajdonosoknak (34 esemény 2027-ben).\n\nDátum státusza: a PDC hivatalos 
- naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.p
- dc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdeme
- s ellenőrizni.
-URL:https://www.pdc.tv
-CATEGORIES:Darts,Players Championship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c7b95752bf53ef22efee@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271101
 SUMMARY:🎯 European Championship 2027
@@ -2401,7 +1721,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7a80bddb6c584e820f3@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271115
 SUMMARY:🎯 Grand Slam of Darts 2027
@@ -2422,7 +1742,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26c7d47ed2d8d0cacfe7@pdc-darts-2027.hu
-DTSTAMP:20261211T214145Z
+DTSTAMP:20261211T214455Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
 SUMMARY:🎯 Players Championship Finals 2027

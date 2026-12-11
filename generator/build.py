@@ -85,6 +85,18 @@ add("Players Championship Finals 2027",D(2027,11,26),D(2027,11,28),"Butlin's Min
     "A ProTour-szezon legjobb 64 játékosának döntője.","Major")
 
 # ---------------------------------------------------------------------------
+# CSAK MAGYAR TV-BEN KÖZVETÍTETT VERSENYEK
+# A naptárba csak azok kerülnek, amelyeket valamelyik magyar csatorna közvetít
+# (vagy várhatóan közvetít). Ami biztosan nem megy magyar tévében, az kimarad.
+# EXCLUDE_CATS: teljes kategóriák, amelyeket nem közvetít magyar TV.
+# NO_HU_TV: egyes tornák pontos nevei (az add()-ban), amelyekről kiderült,
+#           hogy egyik magyar csatorna sem közvetíti.
+# ---------------------------------------------------------------------------
+EXCLUDE_CATS={"Players Championship"}   # csak PDCTV streamen látható
+NO_HU_TV=set()
+ev=[e for e in ev if e["cat"] not in EXCLUDE_CATS and e["name"] not in NO_HU_TV]
+
+# ---------------------------------------------------------------------------
 # JÁTÉKREND (ülések) – MAGYAR IDŐ SZERINT (Europe/Budapest)
 # Ha egy tornához itt ülések szerepelnek, a naptárban az egész napos esemény
 # helyett külön időpontos események jelennek meg (délutáni / esti ülés stb.).
