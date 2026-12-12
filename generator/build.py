@@ -17,7 +17,7 @@ add("Winmau World Masters 2027",D(2027,1,27),D(2027,1,31),"Marshall Arena, Milto
 add("Bahrain Darts Masters 2027 (World Series of Darts)",D(2027,1,14),D(2027,1,15),"Exhibition World Bahrain, Sakhir, Bahrein",SPORTTV_UNC,PDC,
     "A 2027-es World Series of Darts nyitóversenye, 16 játékos. Dátumot a szervezők (BIC/CBX) jelentették be.","World Series")
 add("Dubai Darts Masters 2027 (World Series of Darts)",D(2027,1,22),D(2027,1,23),"Coca-Cola Arena, Dubaj, Egyesült Arab Emírségek",SPORTTV_UNC,PDC,
-    "A 2027-es World Series második állomása. BIZONYTALAN: a dátum jegyértékesítői forrásból származik, PDC-közleményt nem találtam.","World Series",tent=True)
+    "A 2027-es World Series második állomása, 16 játékos. A PDC 2026. nov. 24-én jelentette be (jan. 22–23., Coca-Cola Arena).","World Series")
 pl=[(D(2027,2,4),"Glasgow","OVO Hydro"),(D(2027,2,11),"Berlin","Uber Arena"),(D(2027,2,18),"Newcastle","Utilita Arena"),
  (D(2027,2,25),"Belfast","The O2 Belfast"),(D(2027,3,4),"Cardiff","Utilita Arena"),(D(2027,3,11),"Nottingham","Motorpoint Arena"),
  (D(2027,3,18),"Dublin","3Arena"),(D(2027,3,25),"Antwerpen","AFAS Dome"),(D(2027,4,1),"Brighton","Brighton Centre"),
