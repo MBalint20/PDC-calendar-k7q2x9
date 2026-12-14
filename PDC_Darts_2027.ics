@@ -28,12 +28,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0005e9a9c81a992f2ba0@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261211T200000
 DTEND;TZID=Europe/Budapest:20261212T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.11. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -41,13 +49,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:da44b2a8e86111ef4849@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261212T133000
 DTEND;TZID=Europe/Budapest:20261212T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.12. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -55,12 +71,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:88f5bc7899de8a07b8e6@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261212T200000
 DTEND;TZID=Europe/Budapest:20261213T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.12. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -68,13 +92,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57189b607540c2639f6e@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261213T133000
 DTEND;TZID=Europe/Budapest:20261213T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.13. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -82,12 +114,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:57f5048db31d6a67b53e@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261213T200000
 DTEND;TZID=Europe/Budapest:20261214T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.13. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -95,12 +135,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f20af491c0f2209cf62d@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261214T200000
 DTEND;TZID=Europe/Budapest:20261215T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.14. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -108,13 +156,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1a928a57c69df1b0c532@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261215T133000
 DTEND;TZID=Europe/Budapest:20261215T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.15. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -122,12 +178,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95f9fd1f4a8e6317c5db@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261215T200000
 DTEND;TZID=Europe/Budapest:20261216T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.15. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -135,13 +199,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6bb63f783bc7090803@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261216T133000
 DTEND;TZID=Europe/Budapest:20261216T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.16. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -149,12 +221,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:71247c1e8acc4a65b8ee@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261216T200000
 DTEND;TZID=Europe/Budapest:20261217T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.16. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -162,13 +242,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac99951fb02b3975cad@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261217T133000
 DTEND;TZID=Europe/Budapest:20261217T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.17. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -176,12 +264,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5b17eb2bb38126d88eef@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261217T200000
 DTEND;TZID=Europe/Budapest:20261218T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.17. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -189,13 +285,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:203ca2f96c37dadd1821@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261218T133000
 DTEND;TZID=Europe/Budapest:20261218T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.18. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -203,12 +307,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d6659a68d66afa9496c5@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261218T200000
 DTEND;TZID=Europe/Budapest:20261219T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.18. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -216,13 +328,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9fa0d966f445b1ca7266@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261219T133000
 DTEND;TZID=Europe/Budapest:20261219T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (1.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (1. 
+ kör)\nKezdés (magyar idő): 2026.12.19. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -230,12 +350,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:143c47b479027e0b4ba2@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261219T200000
 DTEND;TZID=Europe/Budapest:20261220T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (1. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (1. kör)\
+ nKezdés (magyar idő): 2026.12.19. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -243,13 +371,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:c29c2b8d0f5cad29a06b@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261220T133000
 DTEND;TZID=Europe/Budapest:20261220T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (2. 
+ kör)\nKezdés (magyar idő): 2026.12.20. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -257,12 +393,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bd31a6e8f834be928f09@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261220T200000
 DTEND;TZID=Europe/Budapest:20261221T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (2. kör)\
+ nKezdés (magyar idő): 2026.12.20. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -270,13 +414,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5bde3aa505488b5b5fa9@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261221T133000
 DTEND;TZID=Europe/Budapest:20261221T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (2. 
+ kör)\nKezdés (magyar idő): 2026.12.21. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -284,12 +436,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:740ae72b18d0a872279d@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261221T200000
 DTEND;TZID=Europe/Budapest:20261222T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (2. kör)\
+ nKezdés (magyar idő): 2026.12.21. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -297,13 +457,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:e4bd80c803087b817d06@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261222T133000
 DTEND;TZID=Europe/Budapest:20261222T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (2. 
+ kör)\nKezdés (magyar idő): 2026.12.22. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -311,12 +479,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:95c4731b3af49c74971a@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261222T200000
 DTEND;TZID=Europe/Budapest:20261223T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (2. kör)\
+ nKezdés (magyar idő): 2026.12.22. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -324,13 +500,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:2a9ac96053b879b4a3c8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261223T133000
 DTEND;TZID=Europe/Budapest:20261223T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (2.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (2. 
+ kör)\nKezdés (magyar idő): 2026.12.23. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -338,12 +522,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:12673545f7e5221b6364@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261223T200000
 DTEND;TZID=Europe/Budapest:20261224T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (2. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (2. kör)\
+ nKezdés (magyar idő): 2026.12.23. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -351,13 +543,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c5cd1de6f8de83f04a@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261227T133000
 DTEND;TZID=Europe/Budapest:20261227T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (3. 
+ kör)\nKezdés (magyar idő): 2026.12.27. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -365,12 +565,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7d7c7c1aec93e80d1338@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261227T200000
 DTEND;TZID=Europe/Budapest:20261228T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (3. kör)\
+ nKezdés (magyar idő): 2026.12.27. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -378,13 +586,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d98ea0d8c6f92694361b@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261228T133000
 DTEND;TZID=Europe/Budapest:20261228T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
   kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (3. 
+ kör)\nKezdés (magyar idő): 2026.12.28. 13:30\nVárható befejezés: kb.
+  17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pala
+ ce (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: S
+ port TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műso
+ rában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24
+ –26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerő
+ sítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos
+  oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -392,12 +608,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bc955f882ba2fcd9203b@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261228T200000
 DTEND;TZID=Europe/Budapest:20261229T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (3. kör)\
+ nKezdés (magyar idő): 2026.12.28. 20:00\nVárható befejezés: kb. 00:00
+  (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Gr
+ eat Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport T
+ V – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában
+ )\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26.
+  és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve
+ .\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal
+ : https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -405,13 +629,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d3e0d614c7bc27c50cdb@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261229T133000
 DTEND;TZID=Europe/Budapest:20261229T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
   kör / nyolcaddöntő)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (3. 
+ kör / nyolcaddöntő)\nKezdés (magyar idő): 2026.12.29. 13:30\nVárhat
+ ó befejezés: kb. 17:30 (becslés\, a meccsek hosszától függ)\nHelysz
+ ín: Alexandra Palace (Great Hall)\, London\, Egyesült Királyság\n\nMag
+ yar közvetítő: Sport TV – Sport1 vagy Sport2 (a pontos csatornát lá
+ sd a Sport TV műsorában)\n\nA PDC világbajnokság\, 128 játékos. Ját
+ ékszünet: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok 
+ hivatalosan megerősítve.\n\nA kezdési időpont a hivatalos játékrend 
+ szerint.\nHivatalos oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -419,13 +651,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a98d982c90764e6f11@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261229T200000
 DTEND;TZID=Europe/Budapest:20261230T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör 
  / nyolcaddöntő)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (3. kör /
+  nyolcaddöntő)\nKezdés (magyar idő): 2026.12.29. 20:00\nVárható befe
+ jezés: kb. 00:00 (becslés\, a meccsek hosszától függ)\nHelyszín: Ale
+ xandra Palace (Great Hall)\, London\, Egyesült Királyság\n\nMagyar köz
+ vetítő: Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Spo
+ rt TV műsorában)\n\nA PDC világbajnokság\, 128 játékos. Játékszün
+ et: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalo
+ san megerősítve.\n\nA kezdési időpont a hivatalos játékrend szerint.
+ \nHivatalos oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -433,13 +673,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:4362543a420b9365fcc6@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261230T133000
 DTEND;TZID=Europe/Budapest:20261230T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (3.
   kör / nyolcaddöntő)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (3. 
+ kör / nyolcaddöntő)\nKezdés (magyar idő): 2026.12.30. 13:30\nVárhat
+ ó befejezés: kb. 17:30 (becslés\, a meccsek hosszától függ)\nHelysz
+ ín: Alexandra Palace (Great Hall)\, London\, Egyesült Királyság\n\nMag
+ yar közvetítő: Sport TV – Sport1 vagy Sport2 (a pontos csatornát lá
+ sd a Sport TV műsorában)\n\nA PDC világbajnokság\, 128 játékos. Ját
+ ékszünet: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok 
+ hivatalosan megerősítve.\n\nA kezdési időpont a hivatalos játékrend 
+ szerint.\nHivatalos oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -447,13 +695,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:5e2a5d24cc6cd26e0730@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20261230T200000
 DTEND;TZID=Europe/Budapest:20261231T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (3. kör 
  / nyolcaddöntő)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (3. kör /
+  nyolcaddöntő)\nKezdés (magyar idő): 2026.12.30. 20:00\nVárható befe
+ jezés: kb. 00:00 (becslés\, a meccsek hosszától függ)\nHelyszín: Ale
+ xandra Palace (Great Hall)\, London\, Egyesült Királyság\n\nMagyar köz
+ vetítő: Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Spo
+ rt TV műsorában)\n\nA PDC világbajnokság\, 128 játékos. Játékszün
+ et: dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalo
+ san megerősítve.\n\nA kezdési időpont a hivatalos játékrend szerint.
+ \nHivatalos oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -461,13 +717,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:1b875b1518a506dec744@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20270101T133000
 DTEND;TZID=Europe/Budapest:20270101T173000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – délutáni ülés (ne
  gyeddöntők)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – délutáni ülés (neg
+ yeddöntők)\nKezdés (magyar idő): 2027.01.01. 13:30\nVárható befejez
+ és: kb. 17:30 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexan
+ dra Palace (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvet
+ ítő: Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport 
+ TV műsorában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet:
+  dec. 24–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan
+  megerősítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nH
+ ivatalos oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -475,13 +739,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fc7f08a395078c4b96@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20270101T200000
 DTEND;TZID=Europe/Budapest:20270102T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – esti ülés (negyedd
  öntők)
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – esti ülés (negyeddö
+ ntők)\nKezdés (magyar idő): 2027.01.01. 20:00\nVárható befejezés: kb
+ . 00:00 (becslés\, a meccsek hosszától függ)\nHelyszín: Alexandra Pal
+ ace (Great Hall)\, London\, Egyesült Királyság\n\nMagyar közvetítő: 
+ Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műs
+ orában)\n\nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 2
+ 4–26. és dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan meger
+ ősítve.\n\nA kezdési időpont a hivatalos játékrend szerint.\nHivatal
+ os oldal: https://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -489,12 +761,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:dfe89a1da7e17948bf04@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20270102T203000
 DTEND;TZID=Europe/Budapest:20270103T000000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – elődöntők
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport TV (Sport1 vagy Sport2)
+LOCATION:Sport TV (Sport1 vagy Sport2)
+DESCRIPTION:PDC World Darts Championship 2026/27 – elődöntők\nKezdés 
+ (magyar idő): 2027.01.02. 20:30\nVárható befejezés: kb. 00:00 (becslé
+ s\, a meccsek hosszától függ)\nHelyszín: Alexandra Palace (Great Hall)
+ \, London\, Egyesült Királyság\n\nMagyar közvetítő: Sport TV – Spo
+ rt1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában)\n\nA PD
+ C világbajnokság\, 128 játékos. Játékszünet: dec. 24–26. és dec.
+  31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve.\n\nA ke
+ zdési időpont a hivatalos játékrend szerint.\nHivatalos oldal: https:/
+ /www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -502,12 +782,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a8d8f0caa9c57ef831c4@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;TZID=Europe/Budapest:20270103T210000
 DTEND;TZID=Europe/Budapest:20270104T003000
 SUMMARY:🎯 PDC World Darts Championship 2026/27 – DÖNTŐ
-LOCATION:Alexandra Palace (Great Hall)\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Sport1
+LOCATION:Sport1
+DESCRIPTION:PDC World Darts Championship 2026/27 – DÖNTŐ\nKezdés (magy
+ ar idő): 2027.01.03. 21:00\nVárható befejezés: kb. 00:30 (becslés\, a
+  meccsek hosszától függ)\nHelyszín: Alexandra Palace (Great Hall)\, Lo
+ ndon\, Egyesült Királyság\n\nMagyar közvetítő: Sport TV – Sport1\n
+ \nA PDC világbajnokság\, 128 játékos. Játékszünet: dec. 24–26. é
+ s dec. 31. Döntő: 2027. január 3. Dátumok hivatalosan megerősítve.\n
+ \nA kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal: h
+ ttps://www.pdc.tv
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -515,13 +802,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d16b183bdf64852182bf@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:🎯 Bahrain Darts Masters 2027 (World Series of Darts)
-LOCATION:Exhibition World Bahrain\, Sakhir\, Bahrein
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Bahrain Darts Masters 2027 (World Series of Darts)\nIdőtartam:
+  2027.01.14. – 2027.01.15.\nHelyszín: Exhibition World Bahrain\, Sakhir
+ \, Bahrein\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (20
+ 27-re nincs hivatalos megerősítés). BIZONYTALAN: a Sport TV 2024-ben t
+ öbbéves szerződést hosszabbított a PDC-vel a nagy tornákra\, így v
+ árhatóan Sport1/Sport2 – ez nem megerősített.\n\nA 2027-es World Ser
+ ies of Darts nyitóversenye\, 16 játékos. Dátumot a szervezők (BIC/CBX
+ ) jelentették be.\n\nDátum státusza: a PDC hivatalos naptára / szervez
+ ői bejelentés szerint.\nHivatalos oldal: https://www.pdc.tv\nA pontos ke
+ zdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,World Series
 STATUS:CONFIRMED
@@ -529,13 +824,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bab1a858bcf0b9921d8a@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
 SUMMARY:🎯 Dubai Darts Masters 2027 (World Series of Darts)
-LOCATION:Coca-Cola Arena\, Dubaj\, Egyesült Arab Emírségek
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Dubai Darts Masters 2027 (World Series of Darts)\nIdőtartam: 2
+ 027.01.22. – 2027.01.23.\nHelyszín: Coca-Cola Arena\, Dubaj\, Egyesült
+  Arab Emírségek\n\nMagyar közvetítő: Magyar közvetítő még nem ism
+ ert (2027-re nincs hivatalos megerősítés). BIZONYTALAN: a Sport TV 2024
+ -ben többéves szerződést hosszabbított a PDC-vel a nagy tornákra\, 
+ így várhatóan Sport1/Sport2 – ez nem megerősített.\n\nA 2027-es Wor
+ ld Series második állomása\, 16 játékos. A PDC 2026. nov. 24-én jele
+ ntette be (jan. 22–23.\, Coca-Cola Arena).\n\nDátum státusza: a PDC hi
+ vatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https
+ ://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt
+  érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,World Series
 STATUS:CONFIRMED
@@ -543,13 +847,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c7d1ae44adb18b35d6@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
 SUMMARY:🎯 Winmau World Masters 2027
-LOCATION:Marshall Arena\, Milton Keynes\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Winmau World Masters 2027\nIdőtartam: 2027.01.27. – 2027.01.
+ 31.\nHelyszín: Marshall Arena\, Milton Keynes\, Egyesült Királyság\n\n
+ Magyar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hi
+ vatalos megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerz
+ ődést hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport
+ 1/Sport2 – ez nem megerősített.\n\nAz év első major tornája (a kor
+ ábbi The Masters helyett). Dátum a PDC 2027-es naptára szerint.\n\nDát
+ um státusza: a PDC hivatalos naptára / szervezői bejelentés szerint.\n
+ Hivatalos oldal: https://www.pdc.tv\nA pontos kezdési időpontokat (magya
+ r idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -557,13 +869,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f604471d6a7c377985f@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:🎯 Premier League Darts 2027 – 1. forduló (Glasgow)
-LOCATION:OVO Hydro\, Glasgow
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 1. forduló (Glasgow)\nIdőtartam
+ : 2027.02.04.\nHelyszín: OVO Hydro\, Glasgow\n\nMagyar közvetítő: Magy
+ ar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). 
+ BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított a 
+ PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem meger
+ ősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-től 
+ 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. fordul
+ ó után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatalos 
+ naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.p
+ dc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdeme
+ s ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -571,13 +892,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd07170739ee12193f2@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:🎯 Premier League Darts 2027 – 2. forduló (Berlin)
-LOCATION:Uber Arena\, Berlin
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 2. forduló (Berlin)\nIdőtartam:
+  2027.02.11.\nHelyszín: Uber Arena\, Berlin\n\nMagyar közvetítő: Magya
+ r közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). B
+ IZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított a P
+ DC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem meger
+ ősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-től 
+ 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. fordul
+ ó után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatalos 
+ naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.p
+ dc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdeme
+ s ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -585,12 +915,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e86abfcb448ea2f579f@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
 SUMMARY:🎯 European Tour 1/15 – Baltic Sea Darts Open 2027
-LOCATION:Wunderino Arena\, Kiel\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 1/15 – Baltic Sea Darts Open 2027\nIdőtartam: 
+ 2027.02.12. – 2027.02.14.\nHelyszín: Wunderino Arena\, Kiel\, Németors
+ zág\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (2027-re 
+ nincs hivatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour ver
+ senyeit a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős m
+ ezőny\, rangsorpontos verseny.\n\nDátum státusza: a PDC hivatalos napt
+ ára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-e
+ urope.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érd
+ emes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -598,13 +936,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b8f64f28f1db43256a64@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:🎯 Premier League Darts 2027 – 3. forduló (Newcastle)
-LOCATION:Utilita Arena\, Newcastle
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 3. forduló (Newcastle)\nIdőtart
+ am: 2027.02.18.\nHelyszín: Utilita Arena\, Newcastle\n\nMagyar közvetít
+ ő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabb
+ ított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez 
+ nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2
+ 027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15
+ . forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hi
+ vatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https
+ ://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt
+  érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -612,12 +959,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:020c45572972a5bfe7c4@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎯 European Tour 2/15 – Poland Darts Open 2027
-LOCATION:EXPO Kraków\, Krakkó\, Lengyelország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 2/15 – Poland Darts Open 2027\nIdőtartam: 2027
+ .02.19. – 2027.02.21.\nHelyszín: EXPO Kraków\, Krakkó\, Lengyelorszá
+ g\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (2027-re nin
+ cs hivatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour versen
+ yeit a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mez
+ őny\, rangsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptár
+ a / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-euro
+ pe.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdeme
+ s ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -625,13 +980,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73362727872557d53a54@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:🎯 Premier League Darts 2027 – 4. forduló (Belfast)
-LOCATION:The O2 Belfast\, Belfast
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 4. forduló (Belfast)\nIdőtartam
+ : 2027.02.25.\nHelyszín: The O2 Belfast\, Belfast\n\nMagyar közvetítő:
+  Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősít
+ és). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbít
+ ott a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem
+  megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027
+ -től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. f
+ orduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivat
+ alos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://
+ www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt é
+ rdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -639,12 +1003,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d0880fae73bb86e4070@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎯 European Tour 3/15 – International Darts Open 2027
-LOCATION:Riesa\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 3/15 – International Darts Open 2027\nIdőtarta
+ m: 2027.02.26. – 2027.02.28.\nHelyszín: Riesa\, Németország\n\nMagyar
+  közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalo
+ s megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4
+  és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, rangs
+ orpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / szervez
+ ői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA po
+ ntos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőri
+ zni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -652,13 +1024,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:485e273d20e586f9cd5f@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:🎯 Premier League Darts 2027 – 5. forduló (Cardiff)
-LOCATION:Utilita Arena\, Cardiff
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 5. forduló (Cardiff)\nIdőtartam
+ : 2027.03.04.\nHelyszín: Utilita Arena\, Cardiff\n\nMagyar közvetítő: 
+ Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősíté
+ s). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbítot
+ t a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem m
+ egerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-t
+ ől 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. for
+ duló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatal
+ os naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://ww
+ w.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érd
+ emes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -666,13 +1047,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0a30f23915e38b9ba3@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:🎯 UK Open 2027
-LOCATION:Butlin's Minehead Resort\, Minehead\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:UK Open 2027\nIdőtartam: 2027.03.05. – 2027.03.07.\nHelyszí
+ n: Butlin's Minehead Resort\, Minehead\, Egyesült Királyság\n\nMagyar k
+ özvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos 
+ megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést 
+ hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2
+  – ez nem megerősített.\n\nAz „FA-kupa a dartsban”: nyílt sorsol
+ ású major torna.\n\nDátum státusza: a PDC hivatalos naptára / szervez
+ ői bejelentés szerint.\nHivatalos oldal: https://www.pdc.tv\nA pontos ke
+ zdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -680,13 +1068,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e3b7ff3402d08d60a01@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:🎯 Premier League Darts 2027 – 6. forduló (Nottingham)
-LOCATION:Motorpoint Arena\, Nottingham
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 6. forduló (Nottingham)\nIdőtar
+ tam: 2027.03.11.\nHelyszín: Motorpoint Arena\, Nottingham\n\nMagyar közv
+ etítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos mege
+ rősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hoss
+ zabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 –
+  ez nem megerősített.\n\nBetMGM Premier League\, csütörtöki játékna
+ p. 2027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, 
+ a 15. forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PD
+ C hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: h
+ ttps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
+ őtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -694,13 +1091,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4498e1859cde73cdd581@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎯 Premier League Darts 2027 – 7. forduló (Dublin)
-LOCATION:3Arena\, Dublin
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 7. forduló (Dublin)\nIdőtartam:
+  2027.03.18.\nHelyszín: 3Arena\, Dublin\n\nMagyar közvetítő: Magyar k
+ özvetítő még nem ismert (2027-re nincs hivatalos megerősítés). BIZO
+ NYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított a PDC-
+ vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem megerős
+ ített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-től 10 
+ játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. forduló u
+ tán a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatalos napt
+ ára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc.t
+ v\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes el
+ lenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -708,12 +1114,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e87c5261cf68eff1ae48@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:🎯 European Tour 4/15 – Darts Grand Prix de France 2027
-LOCATION:Liévin\, Franciaország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 4/15 – Darts Grand Prix de France 2027\nIdőtar
+ tam: 2027.03.19. – 2027.03.21.\nHelyszín: Liévin\, Franciaország\n\nM
+ agyar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hiv
+ atalos megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a
+  MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, 
+ rangsorpontos verseny. Az első PDC-verseny Franciaországban.\n\nDátum s
+ tátusza: a PDC hivatalos naptára / szervezői bejelentés szerint.\nHiva
+ talos oldal: https://www.pdc-europe.tv\nA pontos kezdési időpontokat (ma
+ gyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -721,13 +1135,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:940352c39139bffe30c8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:🎯 Premier League Darts 2027 – 8. forduló (Antwerpen)
-LOCATION:AFAS Dome\, Antwerpen
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 8. forduló (Antwerpen)\nIdőtart
+ am: 2027.03.25.\nHelyszín: AFAS Dome\, Antwerpen\n\nMagyar közvetítő: 
+ Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősíté
+ s). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbítot
+ t a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem m
+ egerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-t
+ ől 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. for
+ duló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatal
+ os naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://ww
+ w.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érd
+ emes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -735,12 +1158,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88f77178ee0c40c24b4c@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270330
 SUMMARY:🎯 European Tour 5/15 – German Darts Grand Prix 2027
-LOCATION:München\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 5/15 – German Darts Grand Prix 2027\nIdőtartam
+ : 2027.03.27. – 2027.03.29.\nHelyszín: München\, Németország\n\nMagy
+ ar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivata
+ los megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MA
+ X4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, ran
+ gsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / szerve
+ zői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA p
+ ontos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőr
+ izni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -748,13 +1179,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cf7338cd28ba8f3a1795@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:🎯 Premier League Darts 2027 – 9. forduló (Brighton)
-LOCATION:Brighton Centre\, Brighton
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 9. forduló (Brighton)\nIdőtarta
+ m: 2027.04.01.\nHelyszín: Brighton Centre\, Brighton\n\nMagyar közvetít
+ ő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabb
+ ított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez 
+ nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2
+ 027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15
+ . forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hi
+ vatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https
+ ://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt
+  érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -762,12 +1202,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f6ae4b4c099c0c2d8657@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:🎯 European Tour 6/15 – European Darts Grand Prix 2027
-LOCATION:Glaspalast\, Sindelfingen\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 6/15 – European Darts Grand Prix 2027\nIdőtart
+ am: 2027.04.02. – 2027.04.04.\nHelyszín: Glaspalast\, Sindelfingen\, N
+ émetország\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (
+ 2027-re nincs hivatalos megerősítés). BIZONYTALAN: 2026-ban a European 
+ Tour versenyeit a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 4
+ 8 fős mezőny\, rangsorpontos verseny.\n\nDátum státusza: a PDC hivatal
+ os naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://ww
+ w.pdc-europe.tv\nA pontos kezdési időpontokat (magyar idő) a torna elő
+ tt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -775,13 +1223,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d2f6fd3bda2505d39d8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:🎯 Premier League Darts 2027 – 10. forduló (Manchester)
-LOCATION:AO Arena\, Manchester
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 10. forduló (Manchester)\nIdőta
+ rtam: 2027.04.08.\nHelyszín: AO Arena\, Manchester\n\nMagyar közvetítő
+ : Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősít
+ és). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbít
+ ott a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem
+  megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027
+ -től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. f
+ orduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivat
+ alos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://
+ www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt é
+ rdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -789,13 +1246,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3b0952331460ca5403@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:🎯 Premier League Darts 2027 – 11. forduló (Rotterdam)
-LOCATION:Rotterdam Ahoy\, Rotterdam
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 11. forduló (Rotterdam)\nIdőtar
+ tam: 2027.04.15.\nHelyszín: Rotterdam Ahoy\, Rotterdam\n\nMagyar közvet
+ ítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos meger
+ ősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hossz
+ abbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – 
+ ez nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap
+ . 2027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a
+  15. forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC
+  hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: ht
+ tps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
+ őtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -803,12 +1269,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:67ecde878d00d57bd2ed@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:🎯 European Tour 7/15 – European Darts Trophy 2027
-LOCATION:Lokhalle\, Göttingen\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 7/15 – European Darts Trophy 2027\nIdőtartam: 
+ 2027.04.16. – 2027.04.18.\nHelyszín: Lokhalle\, Göttingen\, Németorsz
+ ág\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (2027-re n
+ incs hivatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour vers
+ enyeit a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős me
+ zőny\, rangsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptá
+ ra / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-eur
+ ope.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdem
+ es ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -816,13 +1290,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:341a7c3e8e0b37c15b49@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:🎯 Premier League Darts 2027 – 12. forduló (Liverpool)
-LOCATION:M&S Bank Arena\, Liverpool
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 12. forduló (Liverpool)\nIdőtar
+ tam: 2027.04.22.\nHelyszín: M&S Bank Arena\, Liverpool\n\nMagyar közvet
+ ítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos meger
+ ősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hossz
+ abbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – 
+ ez nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap
+ . 2027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a
+  15. forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC
+  hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: ht
+ tps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
+ őtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -830,13 +1313,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:546caec507901aef1310@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:🎯 Premier League Darts 2027 – 13. forduló (Birmingham)
-LOCATION:Utilita Arena\, Birmingham
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 13. forduló (Birmingham)\nIdőta
+ rtam: 2027.04.29.\nHelyszín: Utilita Arena\, Birmingham\n\nMagyar közvet
+ ítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos meger
+ ősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hossz
+ abbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – 
+ ez nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap
+ . 2027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a
+  15. forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC
+  hivatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: ht
+ tps://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna el
+ őtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -844,13 +1336,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1681f8766116de7929b8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:🎯 Premier League Darts 2027 – 14. forduló (Leeds)
-LOCATION:First Direct Arena\, Leeds
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 14. forduló (Leeds)\nIdőtartam:
+  2027.05.06.\nHelyszín: First Direct Arena\, Leeds\n\nMagyar közvetítő
+ : Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősít
+ és). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbít
+ ott a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem
+  megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027
+ -től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. f
+ orduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivat
+ alos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://
+ www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt é
+ rdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -858,12 +1359,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788c31d7c5b12a6386c9@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
 SUMMARY:🎯 European Tour 8/15 – Austrian Darts Open 2027
-LOCATION:Stadthalle Graz\, Graz\, Ausztria
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 8/15 – Austrian Darts Open 2027\nIdőtartam: 20
+ 27.05.07. – 2027.05.09.\nHelyszín: Stadthalle Graz\, Graz\, Ausztria\n\
+ nMagyar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs h
+ ivatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit
+  a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\
+ , rangsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / s
+ zervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv
+ \nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes ell
+ enőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -871,13 +1380,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9dd8f183a838ceb8ab4e@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:🎯 Premier League Darts 2027 – 15. forduló (Aberdeen)
-LOCATION:P&J Live\, Aberdeen
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 15. forduló (Aberdeen)\nIdőtart
+ am: 2027.05.13.\nHelyszín: P&J Live\, Aberdeen\n\nMagyar közvetítő: Ma
+ gyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés)
+ . BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított 
+ a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez nem meg
+ erősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2027-tő
+ l 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15. fordu
+ ló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hivatalos
+  naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.
+ pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdem
+ es ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -885,13 +1403,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de2775f6063c591b4457@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🎯 Premier League Darts 2027 – 16. forduló (Sheffield)
-LOCATION:Utilita Arena\, Sheffield
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – 16. forduló (Sheffield)\nIdőtar
+ tam: 2027.05.20.\nHelyszín: Utilita Arena\, Sheffield\n\nMagyar közvetí
+ tő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabb
+ ított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez 
+ nem megerősített.\n\nBetMGM Premier League\, csütörtöki játéknap. 2
+ 027-től 10 játékos: mindenki kihagy 3 fordulót az első 15-ből\, a 15
+ . forduló után a 9–10. helyezett kiesik.\n\nDátum státusza: a PDC hi
+ vatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https
+ ://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt
+  érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -899,12 +1426,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43810d2e03dfac3b8f9f@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:🎯 European Tour 9/15 – Czech Darts Open 2027
-LOCATION:Prága\, Csehország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 9/15 – Czech Darts Open 2027\nIdőtartam: 2027.
+ 05.21. – 2027.05.23.\nHelyszín: Prága\, Csehország\n\nMagyar közvet
+ ítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos meger
+ ősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 és a 
+ NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, rangsorponto
+ s verseny.\n\nDátum státusza: a PDC hivatalos naptára / szervezői beje
+ lentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA pontos kez
+ dési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -912,13 +1446,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abf17cfa05ccbd56ec81@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:🎯 Premier League Darts 2027 – Döntő (Finals Night)
-LOCATION:The O2\, London\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Premier League Darts 2027 – Döntő (Finals Night)\nIdőtarta
+ m: 2027.05.27.\nHelyszín: The O2\, London\, Egyesült Királyság\n\nMagy
+ ar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivata
+ los megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződ
+ ést hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/S
+ port2 – ez nem megerősített.\n\nA Premier League rájátszása\, a leg
+ jobb négy játékossal.\n\nDátum státusza: a PDC hivatalos naptára / s
+ zervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc.tv\nA pon
+ tos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőriz
+ ni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Premier League
 STATUS:CONFIRMED
@@ -926,13 +1468,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:978379505b0d1a26b5ba@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:🎯 PDC World Cup of Darts 2027
-LOCATION:Eissporthalle\, Frankfurt am Main\, Németország
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:PDC World Cup of Darts 2027\nIdőtartam: 2027.06.10. – 2027.0
+ 6.13.\nHelyszín: Eissporthalle\, Frankfurt am Main\, Németország\n\nMag
+ yar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivat
+ alos megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződ
+ ést hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/S
+ port2 – ez nem megerősített.\n\nNemzetek közötti páros világkupa 
+ – Magyarország is rendszeres résztvevő.\n\nDátum státusza: a PDC hi
+ vatalos naptára / szervezői bejelentés szerint.\nHivatalos oldal: https
+ ://www.pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt
+  érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -940,12 +1490,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b775ffb251736911a30@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:🎯 European Open 2027
-LOCATION:Salzburgarena\, Salzburg\, Ausztria
-DESCRIPTION:Közvetítés: Magyar közvetítő még nem ismert
+LOCATION:Magyar közvetítő még nem ismert
+DESCRIPTION:European Open 2027\nIdőtartam: 2027.06.18. – 2027.06.20.\nHe
+ lyszín: Salzburgarena\, Salzburg\, Ausztria\n\nMagyar közvetítő: Magya
+ r közvetítő még nem ismert (új torna\, nincs hivatalos információ).
+ \n\nÚj major torna: minden Tour Card-tulajdonos indul\, 750 000 GBP össz
+ díjazás. Első kiadás.\n\nDátum státusza: a PDC hivatalos naptára / 
+ szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.t
+ v\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes el
+ lenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -953,12 +1510,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0d15e03974ec65ae0938@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:🎯 European Tour 10/15 – German Darts Open 2027
-LOCATION:Leverkusen\, Németország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 10/15 – German Darts Open 2027\nIdőtartam: 202
+ 7.07.09. – 2027.07.11.\nHelyszín: Leverkusen\, Németország\n\nMagyar 
+ közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos
+  megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 
+ és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, rangso
+ rpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / szervező
+ i bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA pont
+ os kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizn
+ i.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -966,13 +1531,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85ed71917c1a6e04a6f8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270726
 SUMMARY:🎯 World Matchplay 2027
-LOCATION:Winter Gardens\, Blackpool\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:World Matchplay 2027\nIdőtartam: 2027.07.17. – 2027.07.25.\n
+ Helyszín: Winter Gardens\, Blackpool\, Egyesült Királyság\n\nMagyar k
+ özvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos 
+ megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést 
+ hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2
+  – ez nem megerősített.\n\nKilencnapos klasszikus nyári major. A Wome
+ n's World Matchplay július 25-én.\n\nDátum státusza: a PDC hivatalos n
+ aptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pd
+ c.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes
+  ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -980,12 +1553,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7211acaa6621fd2cf7d8@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270830
 SUMMARY:🎯 European Tour 11/15 – Slovak Darts Open 2027
-LOCATION:Pozsony (Bratislava)\, Szlovákia
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 11/15 – Slovak Darts Open 2027\nIdőtartam: 202
+ 7.08.27. – 2027.08.29.\nHelyszín: Pozsony (Bratislava)\, Szlovákia\n\n
+ Magyar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hi
+ vatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit 
+ a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\,
+  rangsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / sz
+ ervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\
+ nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes elle
+ nőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -993,12 +1574,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:02a75da5cd7bd2a4ab8e@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:🎯 European Tour 12/15 – Belgian Darts Open 2027
-LOCATION:Gent\, Belgium
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 12/15 – Belgian Darts Open 2027\nIdőtartam: 20
+ 27.09.03. – 2027.09.05.\nHelyszín: Gent\, Belgium\n\nMagyar közvetít
+ ő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 és a NET
+ 4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, rangsorpontos v
+ erseny. Gent először rendez European Tour versenyt.\n\nDátum státusza:
+  a PDC hivatalos naptára / szervezői bejelentés szerint.\nHivatalos old
+ al: https://www.pdc-europe.tv\nA pontos kezdési időpontokat (magyar idő
+ ) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -1006,12 +1595,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f7818364e7752b961efc@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270913
 SUMMARY:🎯 European Tour 13/15 – Swiss Darts Trophy 2027
-LOCATION:Bázel\, Svájc
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 13/15 – Swiss Darts Trophy 2027\nIdőtartam: 20
+ 27.09.10. – 2027.09.12.\nHelyszín: Bázel\, Svájc\n\nMagyar közvetít
+ ő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 és a NET
+ 4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, rangsorpontos v
+ erseny.\n\nDátum státusza: a PDC hivatalos naptára / szervezői bejelen
+ tés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA pontos kezdé
+ si időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -1019,13 +1615,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:77a1c71e021081bb1167@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270920
 SUMMARY:[?] 🎯 World Series of Darts Finals 2027
-LOCATION:AFAS Live\, Amszterdam\, Hollandia
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:World Series of Darts Finals 2027\nIdőtartam: 2027.09.16. – 
+ 2027.09.19.\nHelyszín: AFAS Live\, Amszterdam\, Hollandia\n\nMagyar közv
+ etítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos mege
+ rősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hoss
+ zabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 –
+  ez nem megerősített.\n\nA World Series döntője. BIZONYTALAN: a PDC-na
+ ptár szept. 16–19-et ír\, egyes források 16–20-at\; a helyszín az 
+ előző évek alapján várható.\n\nDátum státusza: BIZONYTALAN / nem h
+ ivatalosan megerősített.\nHivatalos oldal: https://www.pdc.tv\nA pontos 
+ kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,World Series
 STATUS:TENTATIVE
@@ -1033,13 +1637,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:22c0079931ad265f7361@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271004
 SUMMARY:🎯 World Grand Prix 2027
-LOCATION:Mattioli Arena\, Leicester\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:World Grand Prix 2027\nIdőtartam: 2027.09.27. – 2027.10.03.\
+ nHelyszín: Mattioli Arena\, Leicester\, Egyesült Királyság\n\nMagyar k
+ özvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos 
+ megerősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést 
+ hosszabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2
+  – ez nem megerősített.\n\nDouble-in\, double-out formátumú major.\n
+ \nDátum státusza: a PDC hivatalos naptára / szervezői bejelentés szer
+ int.\nHivatalos oldal: https://www.pdc.tv\nA pontos kezdési időpontokat 
+ (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -1047,12 +1658,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:531b3a08ba3c639e467e@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271011
 SUMMARY:🎯 European Tour 14/15 – Hungarian Darts Trophy 2027
-LOCATION:MVM Dome\, Budapest\, Magyarország
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 14/15 – Hungarian Darts Trophy 2027\nIdőtartam
+ : 2027.10.08. – 2027.10.10.\nHelyszín: MVM Dome\, Budapest\, Magyarorsz
+ ág\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (2027-re n
+ incs hivatalos megerősítés). BIZONYTALAN: 2026-ban a European Tour vers
+ enyeit a MAX4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős me
+ zőny\, rangsorpontos verseny. A magyar állomás – a 2026-os kiadás re
+ kord\, közel 6000 fős European Tour nézőszámot hozott az MVM Dome-ban
+ .\n\nDátum státusza: a PDC hivatalos naptára / szervezői bejelentés s
+ zerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA pontos kezdési id
+ őpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -1060,12 +1680,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d416a64ce8ccabd83d1@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271018
 SUMMARY:🎯 European Tour 15/15 – Dutch Darts Championship 2027
-LOCATION:Maastricht\, Hollandia
-DESCRIPTION:Közvetítés: Várhatóan MAX4 / NET4+ – nem megerősített
+LOCATION:Várhatóan MAX4 / NET4+ – nem megerősített
+DESCRIPTION:European Tour 15/15 – Dutch Darts Championship 2027\nIdőtart
+ am: 2027.10.15. – 2027.10.17.\nHelyszín: Maastricht\, Hollandia\n\nMagy
+ ar közvetítő: Magyar közvetítő még nem ismert (2027-re nincs hivata
+ los megerősítés). BIZONYTALAN: 2026-ban a European Tour versenyeit a MA
+ X4 és a NET4+ adta élőben.\n\nPDC European Tour\, 48 fős mezőny\, ran
+ gsorpontos verseny.\n\nDátum státusza: a PDC hivatalos naptára / szerve
+ zői bejelentés szerint.\nHivatalos oldal: https://www.pdc-europe.tv\nA p
+ ontos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőr
+ izni.
 URL:https://www.pdc-europe.tv
 CATEGORIES:Darts,European Tour
 STATUS:CONFIRMED
@@ -1073,13 +1701,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7b95752bf53ef22efee@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271101
 SUMMARY:🎯 European Championship 2027
-LOCATION:Westfalenhallen\, Dortmund\, Németország
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:European Championship 2027\nIdőtartam: 2027.10.26. – 2027.10
+ .31.\nHelyszín: Westfalenhallen\, Dortmund\, Németország\n\nMagyar köz
+ vetítő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos meg
+ erősítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hos
+ szabbított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 
+ – ez nem megerősített.\n\nEurópa-bajnokság – 2027-től 48 játéko
+ s\, hat nap\, 1 millió GBP díjazás.\n\nDátum státusza: a PDC hivatalo
+ s naptára / szervezői bejelentés szerint.\nHivatalos oldal: https://www
+ .pdc.tv\nA pontos kezdési időpontokat (magyar idő) a torna előtt érde
+ mes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -1087,13 +1723,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7a80bddb6c584e820f3@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271115
 SUMMARY:🎯 Grand Slam of Darts 2027
-LOCATION:Wolverhampton\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Grand Slam of Darts 2027\nIdőtartam: 2027.11.06. – 2027.11.1
+ 4.\nHelyszín: Wolverhampton\, Egyesült Királyság\n\nMagyar közvetít
+ ő: Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerős
+ ítés). BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabb
+ ított a PDC-vel a nagy tornákra\, így várhatóan Sport1/Sport2 – ez 
+ nem megerősített.\n\nCsoportkörös major\, meghívásos és kvalifikál
+ t mezőnnyel.\n\nDátum státusza: a PDC hivatalos naptára / szervezői b
+ ejelentés szerint.\nHivatalos oldal: https://www.pdc.tv\nA pontos kezdés
+ i időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED
@@ -1101,13 +1744,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:26c7d47ed2d8d0cacfe7@pdc-darts-2027.hu
-DTSTAMP:20261214T151218Z
+DTSTAMP:20261214T151749Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271129
 SUMMARY:🎯 Players Championship Finals 2027
-LOCATION:Butlin's Minehead Resort\, Minehead\, Egyesült Királyság
-DESCRIPTION:Közvetítés: Várhatóan Sport TV (Sport1/Sport2) – nem meg
- erősített
+LOCATION:Várhatóan Sport TV (Sport1/Sport2) – nem megerősített
+DESCRIPTION:Players Championship Finals 2027\nIdőtartam: 2027.11.26. – 2
+ 027.11.28.\nHelyszín: Butlin's Minehead Resort\, Minehead\, Egyesült Kir
+ ályság\n\nMagyar közvetítő: Magyar közvetítő még nem ismert (2027
+ -re nincs hivatalos megerősítés). BIZONYTALAN: a Sport TV 2024-ben töb
+ béves szerződést hosszabbított a PDC-vel a nagy tornákra\, így várh
+ atóan Sport1/Sport2 – ez nem megerősített.\n\nA ProTour-szezon legjob
+ b 64 játékosának döntője.\n\nDátum státusza: a PDC hivatalos naptá
+ ra / szervezői bejelentés szerint.\nHivatalos oldal: https://www.pdc.tv\
+ nA pontos kezdési időpontokat (magyar idő) a torna előtt érdemes elle
+ nőrizni.
 URL:https://www.pdc.tv
 CATEGORIES:Darts,Major
 STATUS:CONFIRMED

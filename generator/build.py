@@ -4,6 +4,18 @@ SPORTTV_UNC="Várhatóan Sport TV (Sport1/Sport2) – nem megerősített"
 MAX4_UNC="Várhatóan MAX4 / NET4+ – nem megerősített"
 NONE_UNC="Magyar közvetítő még nem ismert. A Players Championship versenyek jellemzően csak a PDCTV streamen láthatók."
 EO_UNC="Magyar közvetítő még nem ismert"
+# A leírásba kerülő részletes közvetítői szöveg (a helyszín mezőben a rövid tv-szöveg áll).
+TV_DETAIL={
+ SPORTTV_UNC:("Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). "
+  "BIZONYTALAN: a Sport TV 2024-ben többéves szerződést hosszabbított a PDC-vel a nagy tornákra, "
+  "így várhatóan Sport1/Sport2 – ez nem megerősített."),
+ MAX4_UNC:("Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). "
+  "BIZONYTALAN: 2026-ban a European Tour versenyeit a MAX4 és a NET4+ adta élőben."),
+ EO_UNC:"Magyar közvetítő még nem ismert (új torna, nincs hivatalos információ).",
+ "Sport1":"Sport TV – Sport1","Sport2":"Sport TV – Sport2",
+ "Sport TV (Sport1 vagy Sport2)":"Sport TV – Sport1 vagy Sport2 (a pontos csatornát lásd a Sport TV műsorában)",
+}
+def tv_detail(t): return TV_DETAIL.get(t,t)
 PDC="https://www.pdc.tv"; PDCE="https://www.pdc-europe.tv"
 ev=[]
 def add(name,s,e,loc,tv,url,desc,cat,tent=False):
@@ -117,7 +129,7 @@ def _wc():
         if aft: out.append((d,aft,"17:30",f"délutáni ülés ({rnd})",WC_TV))
         out.append((d,eve,"00:00",f"esti ülés ({rnd})",WC_TV))
     out.append((D(2027,1,2),"20:30","00:00","elődöntők",WC_TV))
-    out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport1"))
+    out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport1"))  # a DÖNTŐ a Sport1-en (megerősítve)
     return out
 SESSIONS["PDC World Darts Championship 2026/27"]=_wc()
 
@@ -150,10 +162,14 @@ for e in sorted(ev,key=lambda x:(x["s"],x["name"])):
             e_dt=dt.datetime(d.year,d.month,d.day,eh,em)
             if e_dt<=s_dt: e_dt+=dt.timedelta(days=1)
             suid=hashlib.sha1(f"{e['name']}|{d}|{st}".encode()).hexdigest()[:20]+"@pdc-darts-2027.hu"
-            sdesc=f"Közvetítés: {tv or e['tv']}"
+            stv=tv or e['tv']
+            sdesc=(f"{e['name']} – {label}\nKezdés (magyar idő): {d:%Y.%m.%d.} {st}\n"
+                   f"Várható befejezés: kb. {e_dt:%H:%M} (becslés, a meccsek hosszától függ)\n"
+                   f"Helyszín: {e['loc']}\n\nMagyar közvetítő: {tv_detail(stv)}\n\n{e['desc']}\n\n"
+                   f"A kezdési időpont a hivatalos játékrend szerint.\nHivatalos oldal: {e['url']}")
             L+=["BEGIN:VEVENT",f"UID:{suid}",f"DTSTAMP:{stamp}",
                 f"DTSTART;TZID=Europe/Budapest:{s_dt:%Y%m%dT%H%M%S}",f"DTEND;TZID=Europe/Budapest:{e_dt:%Y%m%dT%H%M%S}",
-                f"SUMMARY:{esc('🎯 '+e['name']+' – '+label)}",f"LOCATION:{esc(e['loc'])}",
+                f"SUMMARY:{esc('🎯 '+e['name']+' – '+label)}",f"LOCATION:{esc(stv)}",
                 f"DESCRIPTION:{esc(sdesc)}",f"URL:{e['url']}",f"CATEGORIES:{esc('Darts,'+e['cat']).replace(chr(92)+',',',',1)}",
                 "STATUS:CONFIRMED","TRANSP:OPAQUE","END:VEVENT"]
         continue
@@ -161,10 +177,12 @@ for e in sorted(ev,key=lambda x:(x["s"],x["name"])):
     dur=f"{e['s']:%Y.%m.%d.}" + ("" if e["s"]==e["e"] else f" – {e['e']:%Y.%m.%d.}")
     status=("Dátum státusza: BIZONYTALAN / nem hivatalosan megerősített." if e["tent"]
             else "Dátum státusza: a PDC hivatalos naptára / szervezői bejelentés szerint.")
-    desc=f"Közvetítés: {e['tv']}"
+    desc=(f"{e['name']}\nIdőtartam: {dur}\nHelyszín: {e['loc']}\n\n"
+          f"Magyar közvetítő: {tv_detail(e['tv'])}\n\n{e['desc']}\n\n{status}\nHivatalos oldal: {e['url']}\n"
+          "A pontos kezdési időpontokat (magyar idő) a torna előtt érdemes ellenőrizni.")
     L+=["BEGIN:VEVENT",f"UID:{uid}",f"DTSTAMP:{stamp}",
         f"DTSTART;VALUE=DATE:{e['s']:%Y%m%d}",f"DTEND;VALUE=DATE:{(e['e']+dt.timedelta(days=1)):%Y%m%d}",
-        f"SUMMARY:{esc(('[?] ' if e['tent'] else '')+'🎯 '+e['name'])}",f"LOCATION:{esc(e['loc'])}",
+        f"SUMMARY:{esc(('[?] ' if e['tent'] else '')+'🎯 '+e['name'])}",f"LOCATION:{esc(e['tv'])}",
         f"DESCRIPTION:{esc(desc)}",f"URL:{e['url']}",f"CATEGORIES:{esc('Darts,'+e['cat']).replace(chr(92)+',',',',1)}",
         f"STATUS:{'TENTATIVE' if e['tent'] else 'CONFIRMED'}","TRANSP:TRANSPARENT","END:VEVENT"]
 L.append("END:VCALENDAR")
