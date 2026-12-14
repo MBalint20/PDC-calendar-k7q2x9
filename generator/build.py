@@ -1,9 +1,9 @@
 import datetime as dt, hashlib
 D=dt.date
-SPORTTV_UNC="Várhatóan Sport TV (Sport1/Sport2) – nem megerősített"
-MAX4_UNC="Várhatóan MAX4 / NET4+ – nem megerősített"
+SPORTTV_UNC="Nem megerősített (várhatóan Sport TV – Sport1/Sport2)"
+MAX4_UNC="Nem megerősített (várhatóan MAX4 / NET4+)"
 NONE_UNC="Magyar közvetítő még nem ismert. A Players Championship versenyek jellemzően csak a PDCTV streamen láthatók."
-EO_UNC="Magyar közvetítő még nem ismert"
+EO_UNC="Nem megerősített (várható csatorna még nem ismert)"
 # A leírásba kerülő részletes közvetítői szöveg (a helyszín mezőben a rövid tv-szöveg áll).
 TV_DETAIL={
  SPORTTV_UNC:("Magyar közvetítő még nem ismert (2027-re nincs hivatalos megerősítés). "
