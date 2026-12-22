@@ -123,11 +123,12 @@ def _wc():
           (D(2026,12,17),"13:30","20:00","1. kör"),(D(2026,12,18),"13:30","20:00","1. kör"),(D(2026,12,19),"13:30","20:00","1. kör"),
           (D(2026,12,20),"13:30","20:00","2. kör"),(D(2026,12,21),"13:30","20:00","2. kör"),(D(2026,12,22),"13:30","20:00","2. kör"),
           (D(2026,12,23),"13:30","20:00","2. kör"),(D(2026,12,27),"13:30","20:00","3. kör"),(D(2026,12,28),"13:30","20:00","3. kör"),
-          (D(2026,12,29),"13:30","20:00","3. kör / nyolcaddöntő"),(D(2026,12,30),"13:30","20:00","3. kör / nyolcaddöntő"),
+          (D(2026,12,29),"13:30","20:00",("3. kör","3. kör / nyolcaddöntő")),(D(2026,12,30),"13:30","20:00","nyolcaddöntő"),
           (D(2027,1,1),"13:30","20:00","negyeddöntők")]
     for d,aft,eve,rnd in days:
-        if aft: out.append((d,aft,"17:30",f"délutáni ülés ({rnd})",WC_TV))
-        out.append((d,eve,"00:00",f"esti ülés ({rnd})",WC_TV))
+        ra,re=rnd if isinstance(rnd,tuple) else (rnd,rnd)  # (délutáni, esti) forduló
+        if aft: out.append((d,aft,"17:30",f"délutáni ülés ({ra})",WC_TV))
+        out.append((d,eve,"00:00",f"esti ülés ({re})",WC_TV))
     out.append((D(2027,1,2),"20:30","00:00","elődöntők",WC_TV))
     out.append((D(2027,1,3),"21:00","00:30","DÖNTŐ","Sport1"))  # a DÖNTŐ a Sport1-en (megerősítve)
     return out
